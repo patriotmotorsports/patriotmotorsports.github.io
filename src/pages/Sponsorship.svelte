@@ -18,7 +18,7 @@
           href: "https://www.northropgrumman.com/",
           src: "/Sponsorship/Sponsors/Northrop-Grumman-Logo.png",
           alt: "Northrop Grumman",
-          style: "width:100%;",
+          style: "",
         },
         {
           href: "https://www.ghaasfoundation.org/",
@@ -31,10 +31,29 @@
     {
       name: "Green",
       className: "green",
-      logos: [{
-          href: "https://solidworks.com",
+      logos: [
+        {
+          href: "https://www.solidworks.com",
           src: "/Sponsorship/Sponsors/SolidWorks-Logo.png",
-          alt: "Walmart",
+          alt: "SOLIDWORKS",
+          style: "",
+        },
+        {
+          href: "https://ffx.com",
+          src: "/Sponsorship/Sponsors/ffx circle auto repair.png",
+          alt: "FFX Circle Auto Repair",
+          style: "",
+        },
+        {
+          href: "https://harness-design.com",
+          src: "/Sponsorship/Sponsors/harness-design.svg",
+          alt: "Harness Design",
+          style: "",
+        },
+        {
+          href: "https://rapidharness.com",
+          src: "/Sponsorship/Sponsors/rapid-harness-logo-black.svg",
+          alt: "RapidHarness",
           style: "",
         },
       ],
@@ -47,7 +66,7 @@
           href: "https://walmart.com",
           src: "/Sponsorship/Sponsors/Walmart_logo_(2025).svg",
           alt: "Walmart",
-          style: ";",
+          style: "",
         },],
     },
   ];
@@ -299,27 +318,40 @@
   }
   .sponsor-list {
     position: relative;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
     align-items: center;
   }
   .sponsor-list a {
     display: grid;
-    min-height: 110px;
+    width: 220px;
+    height: 128px;
     place-items: center;
-    padding: 1rem; 
-    filter: drop-shadow(2px 4px 2px black);
-    transition: transform 220ms;
+    padding: 1.25rem;
+    background: rgb(255 255 255 / 56%);
+    filter: drop-shadow(2px 4px 2px rgb(0 0 0 / 65%));
+    transition: 220ms;
+  }
+  .tier-card.gold .sponsor-list a {
+    width: 280px;
+    height: 160px;
   }
   .sponsor-list a:hover {
     transform: translateY(-6px);
+    background: rgb(255 255 255 / 80%);
   }
   .sponsor-list img {
     display: block;
+    width: 176px;
+    height: 88px;
     max-width: 100%;
-    max-height: 100px;
-    height: auto;
+    max-height: 100%;
+    object-fit: contain;
+  }
+  .tier-card.gold .sponsor-list img {
+    width: 220px;
+    height: 112px;
   }
   .benefit-section {
     position: relative;
@@ -388,6 +420,15 @@
     margin-top: 1rem;
   }
   @media (max-width: 768px) {
+    .sponsor-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .sponsor-list a,
+    .tier-card.gold .sponsor-list a {
+      width: 100%;
+      height: 112px;
+    }
     .page-hero {
       padding-top: 10rem;
     }
