@@ -5,5 +5,10 @@
       <p>Sorry, we couldn't find that page!</p>
     </div>
   </section>
-
 </main>
+
+<style>
+  section {
+    padding: 32px 20vw;
+  }
+</style>

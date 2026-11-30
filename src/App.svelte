@@ -7,6 +7,7 @@
   import Sponsorship from "./pages/Sponsorship.svelte";
   import NotFound from "./pages/NotFound.svelte";
   import Leadership from "./pages/Leadership.svelte";
+  import News from "./pages/News.svelte";
 
   export let route = pathToRoute(location.pathname);
 
@@ -103,6 +104,8 @@
     <Sponsorship />
   {:else if route === "/leadership"}
     <Leadership />
+  {:else if route === "/news"}
+    <News />
   {:else}
     <NotFound />
   {/if}

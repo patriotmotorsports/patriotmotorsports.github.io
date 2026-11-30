@@ -1,4 +1,5 @@
 import { defineConfig } from 'vite'
+import { mdsvex } from 'mdsvex';
 import { svelte } from '@sveltejs/vite-plugin-svelte'
 
 // https://vite.dev/config/

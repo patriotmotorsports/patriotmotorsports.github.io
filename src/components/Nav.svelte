@@ -44,6 +44,16 @@
         class:nav-active={route === "/sponsorship"}
         on:click|preventDefault={() => navigate("/sponsorship")}>Sponsorship</a
       >
+      <a
+        href="/news"
+        class:nav-active={route === "/news"}
+        on:click|preventDefault={() => navigate("/news")}>News</a
+      >
+      <!--<a
+        href="/leadership"
+        class:nav-active={route === "/leadership"}
+        on:click|preventDefault={() => navigate("/leadership")}>Leadership</a
+      >-->
     </div>
   </div>
   <div class="nav-checker checker" aria-hidden="true"></div>
@@ -54,7 +64,7 @@
     position: fixed;
     top: 0;
     left: 0;
-    z-index: 1000;
+    z-index: 10;
     width: 100%;
     background: var(--panel);
   }

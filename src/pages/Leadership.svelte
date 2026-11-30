@@ -1,4 +1,5 @@
 <main class="content">
+<br><br>
   <section class="section">
     <div class="img"><img src="/leadership/President.jpg" alt="President" /></div>
     <div class="text" style="text-align:left;">
