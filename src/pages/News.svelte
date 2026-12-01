@@ -1,30 +1,40 @@
 <script lang="ts">
   import PostLayout from "../components/PostLayout.svelte";
-  import type { ComponentType } from "svelte";
 
-  const posts: Record<string, { default: ComponentType }> = import.meta.glob(
+  const posts = import.meta.glob<string>(
     "/src/pages/news/*.md",
-    { eager: true },
+    { eager: true, query: "?raw", import: "default" },
   );
 </script>
 
-<main class="content">
-  <br /><br />
-  <section class="section">
+<div class="news-page">
+  <section class="news-heading">
     <h1 class="section-title">News</h1>
   </section>
 
   {#each Object.entries(posts) as [path, importPost]}
-    <PostLayout image={new URL(path.replace("md", "jpg"), import.meta.url).href}>
-      {#await importPost then { default: Post }}<Post />{/await}
-    </PostLayout>
+    <PostLayout
+      image={new URL(path.replace(".md", ".jpg"), import.meta.url).href}
+      markdown={importPost}
+    />
   {/each}
 
-  <section class="section"></section>
-</main>
+</div>
 
 <style>
-  section {
-    padding: 32px 20vw;
+  .news-page {
+    width: 100%;
+    min-width: 0;
+    padding: 5rem 0 2rem;
+  }
+  .news-heading {
+    width: min(960px, calc(100% - 2rem));
+    margin: 0 auto;
+    padding: 1.5rem 0;
+    text-align: center;
+  }
+  .section-title {
+    margin: 0;
+    overflow-wrap: anywhere;
   }
 </style>
