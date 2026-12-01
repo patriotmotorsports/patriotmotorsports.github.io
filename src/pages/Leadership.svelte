@@ -1,7 +1,9 @@
 <main class="content">
-<br><br>
+  <br /><br />
   <section class="section">
-    <div class="img"><img src="/leadership/President.jpg" alt="President" /></div>
+    <div class="img">
+      <img src="/leadership/President.jpg" alt="President" />
+    </div>
     <div class="text" style="text-align:left;">
       <h1>Adriano Ruiz Yanez</h1>
       <h3>President</h3>
@@ -12,10 +14,14 @@
       <h1>Zach Sprouse</h1>
       <h3>Vice President</h3>
     </div>
-    <div class="img"><img src="/leadership/VicePresident.jpg" alt="Vice President" /></div>
+    <div class="img">
+      <img src="/leadership/VicePresident.jpg" alt="Vice President" />
+    </div>
   </section>
   <section class="section">
-    <div class="img"><img src="/leadership/Treasurer.jpg" alt="Treasurer" /></div>
+    <div class="img">
+      <img src="/leadership/Treasurer.jpg" alt="Treasurer" />
+    </div>
     <div class="text" style="text-align:left;">
       <h1>Narayana Sundarrajan</h1>
       <h3>Treasurer</h3>
@@ -23,16 +29,67 @@
   </section>
   <section class="section">
     <div class="text" style="text-align:right;">
-      <h1>Alexander English</h1>
+      <h1>Anijith Short</h1>
       <h3>Secretary</h3>
     </div>
-    <div class="img"><img src="/leadership/Secretary.jpg" alt="Secretary" /></div>
+    <div class="img">
+      <img src="/leadership/Secretary.jpg" alt="Secretary" />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="img">
+      <img src="/leadership/ChassisTeamLead.jpg" alt="Chassis Team Lead Cory" />
+    </div>
+    <div class="text">
+      <h1>Cory Jacob Maddamma</h1>
+      <h3>Chassis Team Lead and</h3>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="text">
+      <h1>David Pearlstein</h1>
+      <h3>Chassis Team Lead</h3>
+    </div>
+    <div class="img">
+      <img src="/leadership/ChassisTeamLead2.jpg" alt="Chassis Team Lead David" />
+    </div>
   </section>
   <section class="section">
-    <div class="img"><img src="/leadership/PowertrainTeamLead.jpg" alt="Powertrain Team Lead" /></div>
+    <div class="img">
+      <img
+        src="/leadership/PowertrainTeamLead.jpg"
+        alt="Powertrain Team Lead"
+      />
+    </div>
     <div class="text">
       <h1>Tommy Nguyen</h1>
       <h3>Powertrain Team Lead</h3>
+    </div>
+  </section>
+  <section class="section">
+    <div class="text">
+      <h1>William Sanger</h1>
+      <h3>Electrical Team Lead</h3>
+    </div>
+    <div class="img">
+      <img
+        src="/leadership/ElectricalTeamLead.jpg"
+        alt="Electrical Team Lead"
+      />
+    </div>
+  </section>
+  <section class="section">
+    <div class="img">
+      <img
+        src="/leadership/CapstoneTeamLead.jpg"
+        alt="Electrical Team Lead"
+      />
+    </div>
+    <div class="text">
+      <h1>Finnegan Cesario-mckeon</h1>
+      <h3>Capstone Team Lead</h3>
     </div>
   </section>
 </main>
@@ -55,8 +112,8 @@
     border-radius: 8px;
   }
 
-  section .text h3{
-    font-weight:600;
+  section .text h3 {
+    font-weight: 600;
   }
   section .text {
     padding: 16px;

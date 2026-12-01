@@ -31,6 +31,18 @@
         on:click|preventDefault|stopPropagation={() => navigate("/sponsorship")}
         >Sponsorship</a
       >
+      <a
+        href="/news"
+        class:ham-active={route === "/news"}
+        on:click|preventDefault|stopPropagation={() => navigate("/news")}
+        >News</a
+      >
+      <!--<a
+        href="/leadership"
+        class:ham-active={route === "/leadership"}
+        on:click|preventDefault|stopPropagation={() => navigate("/leadership")}
+        >Leadership</a
+    >-->
     </div>
   </div>
 </div>

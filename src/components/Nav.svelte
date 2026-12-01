@@ -53,7 +53,7 @@
         href="/leadership"
         class:nav-active={route === "/leadership"}
         on:click|preventDefault={() => navigate("/leadership")}>Leadership</a
-      >-->
+    >-->
     </div>
   </div>
   <div class="nav-checker checker" aria-hidden="true"></div>
