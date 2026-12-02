@@ -342,7 +342,6 @@
     z-index: 1;
     min-height: 22rem;
     margin: 0;
-    overflow: hidden;
     border: 1px solid rgb(255 255 255 / 16%);
     background: var(--panel);
     clip-path: polygon(0 0, 94% 0, 100% 12%, 100% 100%, 6% 100%, 0 88%);
