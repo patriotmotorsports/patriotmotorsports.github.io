@@ -314,7 +314,7 @@
   .tier-card .race-num {
     top: 1.5rem;
     right: 1rem;
-    opacity:0.5;
+    opacity:0.3;
   }
   .sponsor-list {
     position: relative;
@@ -329,8 +329,9 @@
     height: 128px;
     place-items: center;
     padding: 1.25rem;
-    background: rgb(255 255 255 / 56%);
-    filter: drop-shadow(2px 4px 2px rgb(0 0 0 / 65%));
+    background: rgb(255 255 255 / 36%);
+    filter: drop-shadow(2px 4px 2px rgb(0 0 0 / 35%));
+    clip-path: polygon(0 0, 94% 0, 100% 10%, 100% 100%, 6% 100%, 0 90%);
     transition: 220ms;
   }
   .tier-card.gold .sponsor-list a {
