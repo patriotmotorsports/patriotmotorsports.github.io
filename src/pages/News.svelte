@@ -14,7 +14,7 @@
 
   {#each Object.entries(posts) as [path, importPost]}
     <PostLayout
-      image={new URL(path.replace(".md", ".jpg"), import.meta.url).href}
+      image={`/news/${path.split("/").at(-1)?.replace(/\.md$/, ".jpg")}`}
       markdown={importPost}
     />
   {/each}
