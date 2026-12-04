@@ -141,7 +141,7 @@
   .image-wrapper {
     position: relative;
     overflow: hidden;
-    aspect-ratio: 16 / 9;
+    /*aspect-ratio: 16 / 9;*/
   }
 
   @media (min-width: 720px) {
