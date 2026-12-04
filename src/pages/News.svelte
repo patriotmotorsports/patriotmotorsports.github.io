@@ -12,7 +12,7 @@
     <h1 class="section-title">News</h1>
   </section>
 
-  {#each Object.entries(posts) as [path, importPost]}
+  {#each [...Object.entries(posts)].reverse() as [path, importPost]}
     <PostLayout
       image={`/news/${path.split("/").at(-1)?.replace(/\.md$/, ".jpg")}`}
       markdown={importPost}
